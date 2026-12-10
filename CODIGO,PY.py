@@ -1,4 +1,4 @@
-"""Aplicación de consola - primera entrega del SGD integrado al SIIGE."""
+
 from getpass import getpass
 from sgd_siige.database import inicializar_bd, conectar, existe_administrador
 from sgd_siige.security import Autenticacion, Auditoria, ControlAcceso
